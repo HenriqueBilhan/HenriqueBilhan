@@ -52,7 +52,7 @@ Tenho interesse em desenvolvimento de software, criação de aplicações, tecno
 ---
 
 
-## 🐊 Pac-Man das contribuições
+##  Pac-Man
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/HenriqueBilhan/HenriqueBilhan/output/pacman-contribution-graph.svg" />
